@@ -1,0 +1,163 @@
+imported C:\Users\webga\circolab_cad\tray_holder_concepts\C1_DEMO_CLAMPED.step -> C:\Users\webga\circolab_cad\tray_holder_concepts\C1_DEMO_CLAMPED.prt exists: True
+imported C:\Users\webga\circolab_cad\tray_holder_concepts\C1_DEMO_LOADING.step -> C:\Users\webga\circolab_cad\tray_holder_concepts\C1_DEMO_LOADING.prt exists: True
+imported C:\Users\webga\circolab_cad\tray_holder_concepts\C2_DEMO_CLAMPED.step -> C:\Users\webga\circolab_cad\tray_holder_concepts\C2_DEMO_CLAMPED.prt exists: True
+imported C:\Users\webga\circolab_cad\tray_holder_concepts\C2_DEMO_LOADING.step -> C:\Users\webga\circolab_cad\tray_holder_concepts\C2_DEMO_LOADING.prt exists: True
+imported C:\Users\webga\circolab_cad\tray_holder_concepts\C3_DEMO_CLAMPED.step -> C:\Users\webga\circolab_cad\tray_holder_concepts\C3_DEMO_CLAMPED.prt exists: True
+imported C:\Users\webga\circolab_cad\tray_holder_concepts\C3_DEMO_LOADING.step -> C:\Users\webga\circolab_cad\tray_holder_concepts\C3_DEMO_LOADING.prt exists: True
+imported C:\Users\webga\circolab_cad\tray_holder_concepts\C4_DEMO_CLAMPED.step -> C:\Users\webga\circolab_cad\tray_holder_concepts\C4_DEMO_CLAMPED.prt exists: True
+imported C:\Users\webga\circolab_cad\tray_holder_concepts\C4_DEMO_LOADING.step -> C:\Users\webga\circolab_cad\tray_holder_concepts\C4_DEMO_LOADING.prt exists: True
+VERIFY C1_DEMO_CLAMPED units 1 | components 17 | solid bodies 91
+     C1C_TRAYS_x8
+       C1C_tray_1
+       C1C_tray_1
+       C1C_tray_1
+       C1C_tray_1
+       C1C_tray_1
+       C1C_tray_1
+       C1C_tray_1
+       C1C_tray_1
+     C1C_HOLDER
+       C1C_base_plate
+       C1C_side_runners_x2
+       C1C_index_bushings_x2
+       C1C_end_handles_x2
+       C1C_datum_pins_x24
+       C1C_plunger_housings_x24
+       C1C_plunger_noses_x24
+VERIFY C1_DEMO_LOADING units 1 | components 17 | solid bodies 91
+     C1L_TRAYS_x8
+       C1L_tray_1
+       C1L_tray_1
+       C1L_tray_1
+       C1L_tray_1
+       C1L_tray_1
+       C1L_tray_1
+       C1L_tray_1
+       C1L_tray_1
+     C1L_HOLDER
+       C1L_base_plate
+       C1L_side_runners_x2
+       C1L_index_bushings_x2
+       C1L_end_handles_x2
+       C1L_datum_pins_x24
+       C1L_plunger_housings_x24
+       C1L_plunger_noses_x24
+VERIFY C2_DEMO_CLAMPED units 1 | components 18 | solid bodies 139
+     C2C_TRAYS_x8
+       C2C_tray_1
+       C2C_tray_1
+       C2C_tray_1
+       C2C_tray_1
+       C2C_tray_1
+       C2C_tray_1
+       C2C_tray_1
+       C2C_tray_1
+     C2C_HOLDER
+       C2C_base_plate
+       C2C_side_runners_x2
+       C2C_index_bushings_x2
+       C2C_end_handles_x2
+       C2C_datum_pins_x24
+       C2C_hook_posts_x32
+       C2C_hook_arms_x32
+       C2C_hook_knobs_x32
+VERIFY C2_DEMO_LOADING units 1 | components 18 | solid bodies 139
+     C2L_TRAYS_x8
+       C2L_tray_1
+       C2L_tray_1
+       C2L_tray_1
+       C2L_tray_1
+       C2L_tray_1
+       C2L_tray_1
+       C2L_tray_1
+       C2L_tray_1
+     C2L_HOLDER
+       C2L_base_plate
+       C2L_side_runners_x2
+       C2L_index_bushings_x2
+       C2L_end_handles_x2
+       C2L_datum_pins_x24
+       C2L_hook_posts_x32
+       C2L_hook_arms_x32
+       C2L_hook_knobs_x32
+VERIFY C3_DEMO_CLAMPED units 1 | components 22 | solid bodies 61
+     C3C_TRAYS_x8
+       C3C_tray_1
+       C3C_tray_1
+       C3C_tray_1
+       C3C_tray_1
+       C3C_tray_1
+       C3C_tray_1
+       C3C_tray_1
+       C3C_tray_1
+     C3C_HOLDER
+       C3C_base_plate
+       C3C_side_runners_x2
+       C3C_index_bushings_x2
+       C3C_end_handles_x2
+       C3C_center_datum_rail
+       C3C_x_locating_pins_x16
+       C3C_slider_bars_x2
+       C3C_push_pads_x16
+       C3C_bar_guides_x4
+       C3C_eccentric_shaft_front_lever
+       C3C_eccentric_shaft_back
+       C3C_tie_rod
+VERIFY C3_DEMO_LOADING units 1 | components 22 | solid bodies 61
+     C3L_TRAYS_x8
+       C3L_tray_1
+       C3L_tray_1
+       C3L_tray_1
+       C3L_tray_1
+       C3L_tray_1
+       C3L_tray_1
+       C3L_tray_1
+       C3L_tray_1
+     C3L_HOLDER
+       C3L_base_plate
+       C3L_side_runners_x2
+       C3L_index_bushings_x2
+       C3L_end_handles_x2
+       C3L_center_datum_rail
+       C3L_x_locating_pins_x16
+       C3L_slider_bars_x2
+       C3L_push_pads_x16
+       C3L_bar_guides_x4
+       C3L_eccentric_shaft_front_lever
+       C3L_eccentric_shaft_back
+       C3L_tie_rod
+VERIFY C4_DEMO_CLAMPED units 1 | components 16 | solid bodies 67
+     C4C_TRAYS_x8
+       C4C_tray_1
+       C4C_tray_1
+       C4C_tray_1
+       C4C_tray_1
+       C4C_tray_1
+       C4C_tray_1
+       C4C_tray_1
+       C4C_tray_1
+     C4C_HOLDER
+       C4C_base_plate
+       C4C_side_runners_x2
+       C4C_index_bushings_x2
+       C4C_end_handles_x2
+       C4C_datum_bosses_x24
+       C4C_flex_fingers_x24
+VERIFY C4_DEMO_LOADING units 1 | components 16 | solid bodies 67
+     C4L_TRAYS_x8
+       C4L_tray_1
+       C4L_tray_1
+       C4L_tray_1
+       C4L_tray_1
+       C4L_tray_1
+       C4L_tray_1
+       C4L_tray_1
+       C4L_tray_1
+     C4L_HOLDER
+       C4L_base_plate
+       C4L_side_runners_x2
+       C4L_index_bushings_x2
+       C4L_end_handles_x2
+       C4L_datum_bosses_x24
+       C4L_flex_fingers_x24
+DONE

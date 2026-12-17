@@ -1,0 +1,69 @@
+imported C:\Users\webga\circolab_cad\tray_holder_concepts\C6\C6_DEMO_LOADING.step -> C:\Users\webga\circolab_cad\tray_holder_concepts\C6\C6_DEMO_LOADING.prt exists: True
+imported C:\Users\webga\circolab_cad\tray_holder_concepts\C6\C6_DEMO_MAX.step -> C:\Users\webga\circolab_cad\tray_holder_concepts\C6\C6_DEMO_MAX.prt exists: True
+imported C:\Users\webga\circolab_cad\tray_holder_concepts\C6\C6_DEMO_MIN.step -> C:\Users\webga\circolab_cad\tray_holder_concepts\C6\C6_DEMO_MIN.prt exists: True
+imported C:\Users\webga\circolab_cad\tray_holder_concepts\C6\C6_self_centering_fingers.step -> C:\Users\webga\circolab_cad\tray_holder_concepts\C6\C6_self_centering_fingers.prt exists: True
+VERIFY C6_DEMO_LOADING units 1 | components 15 | solid bodies 67
+     C6LO_TRAYS_x8
+       C6LO_tray_1
+       C6LO_tray_1
+       C6LO_tray_1
+       C6LO_tray_1
+       C6LO_tray_1
+       C6LO_tray_1
+       C6LO_tray_1
+       C6LO_tray_1
+     C6LO_HOLDER
+       C6LO_base_plate
+       C6LO_side_runners_x2
+       C6LO_index_bushings_x2
+       C6LO_end_handles_x2
+       C6LO_spring_fingers_x48
+VERIFY C6_DEMO_MAX units 1 | components 15 | solid bodies 67
+     C6MA_TRAYS_x8
+       C6MA_tray_1
+       C6MA_tray_1
+       C6MA_tray_1
+       C6MA_tray_1
+       C6MA_tray_1
+       C6MA_tray_1
+       C6MA_tray_1
+       C6MA_tray_1
+     C6MA_HOLDER
+       C6MA_base_plate
+       C6MA_side_runners_x2
+       C6MA_index_bushings_x2
+       C6MA_end_handles_x2
+       C6MA_spring_fingers_x48
+VERIFY C6_DEMO_MIN units 1 | components 15 | solid bodies 67
+     C6MI_TRAYS_x8
+       C6MI_tray_1
+       C6MI_tray_1
+       C6MI_tray_1
+       C6MI_tray_1
+       C6MI_tray_1
+       C6MI_tray_1
+       C6MI_tray_1
+       C6MI_tray_1
+     C6MI_HOLDER
+       C6MI_base_plate
+       C6MI_side_runners_x2
+       C6MI_index_bushings_x2
+       C6MI_end_handles_x2
+       C6MI_spring_fingers_x48
+VERIFY C6_self_centering_fingers units 1 | components 15 | solid bodies 67
+     C6_TRAYS_x8
+       C6_tray_1
+       C6_tray_1
+       C6_tray_1
+       C6_tray_1
+       C6_tray_1
+       C6_tray_1
+       C6_tray_1
+       C6_tray_1
+     C6_HOLDER
+       C6_base_plate
+       C6_side_runners_x2
+       C6_index_bushings_x2
+       C6_end_handles_x2
+       C6_spring_fingers_x48
+DONE
